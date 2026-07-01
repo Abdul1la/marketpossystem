@@ -1,0 +1,562 @@
+﻿{
+  "@@locale": "en",
+  "app_title": "Market POS System",
+  "common_retry": "Retry",
+  "common_cancel": "Cancel",
+  "common_save": "Save",
+  "common_create": "Create",
+  "common_edit": "Edit",
+  "common_delete": "Delete",
+  "common_close": "Close",
+  "common_view": "View",
+  "common_actions": "Actions",
+  "common_status": "Status",
+  "common_search": "Search",
+  "common_notes": "Notes",
+  "common_required": "Required",
+  "common_active": "Active",
+  "common_inactive": "Inactive",
+  "common_all": "All",
+  "common_none": "None",
+  "common_optional": "Optional",
+  "common_confirm": "Confirm",
+  "common_type_confirm": "Type CONFIRM",
+  "common_please_type_confirm": "Please type CONFIRM",
+  "common_discard_unsaved_title": "Discard unsaved changes?",
+  "common_discard_unsaved_message": "You have unsaved edits in this form.",
+  "common_keep_editing": "Keep Editing",
+  "common_discard": "Discard",
+  "common_show_inactive": "Show inactive",
+  "common_show_resolved": "Show resolved",
+  "common_save_and_new": "Save & New",
+  "common_date": "Date",
+  "common_name": "Name",
+  "common_address": "Address",
+  "common_phone": "Phone",
+  "common_role": "Role",
+  "common_full_name": "Full Name",
+  "common_username": "Username",
+  "common_password": "Password",
+  "common_filter_category": "Category",
+  "common_image": "Image",
+  "common_qty": "Qty",
+  "common_total": "Total",
+  "common_type": "Type",
+  "common_message": "Message",
+  "common_created": "Created",
+  "common_resolved": "Resolved",
+  "common_product": "Product",
+  "common_invoice": "Invoice",
+  "common_supplier": "Supplier",
+  "common_payment": "Payment",
+  "common_created_at": "Created",
+  "common_reason": "Reason",
+  "common_language": "Language",
+  "common_english": "English",
+  "common_arabic": "Arabic",
+  "common_low_stock": "Low stock",
+  "common_expiry_soon": "Expiry soon",
+  "role_admin": "Admin",
+  "role_manager": "Manager",
+  "role_cashier": "Cashier",
+  "sale_status_paid": "PAID",
+  "sale_status_voided": "VOIDED",
+  "purchase_status_posted": "POSTED",
+  "purchase_status_canceled": "CANCELED",
+  "alert_type_low_stock": "LOW_STOCK",
+  "alert_type_expiry_soon": "EXPIRY_SOON",
+  "alert_type_expired": "EXPIRED",
+  "payment_cash": "Cash",
+  "payment_card": "Card",
+  "payment_mixed": "Mixed",
+  "shell_initializing_db": "Initializing local database...",
+  "shell_brand": "Market POS",
+  "shell_logout": "Logout",
+  "shell_local_offline_mode": "Local Offline Mode",
+  "shell_global_search": "Global search",
+  "shell_home_prefix": "Home / {title}",
+  "@shell_home_prefix": {
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    }
+  },
+  "nav_group_operations": "Operations",
+  "nav_group_inventory": "Inventory",
+  "nav_group_administration": "Administration",
+  "nav_pos": "POS",
+  "nav_sales_history": "Sales History",
+  "nav_products": "Products",
+  "nav_vegetables": "Vegetables",
+  "nav_categories": "Categories",
+  "nav_suppliers": "Suppliers",
+  "nav_purchases": "Purchases",
+  "nav_receipts": "Receipts",
+  "nav_alerts": "Alerts",
+  "nav_users": "Users",
+  "nav_settings": "Settings",
+  "nav_receipt_setup": "Receipt Setup",
+  "topbar_warehouse": "Warehouse",
+  "section_pos_label": "POS / Cashier",
+  "section_pos_subtitle": "Sell products, checkout invoices, and print receipts.",
+  "section_warehouse_label": "Warehouse / Inventory",
+  "section_warehouse_subtitle": "Track stock, purchases, suppliers, and alerts.",
+  "launch_open_module": "Open Module",
+  "warehouse_low_stock_count": "{count} low stock",
+  "@warehouse_low_stock_count": {
+    "placeholders": {
+      "count": {
+        "type": "String"
+      }
+    }
+  },
+  "warehouse_purchase_orders": "Purchase Orders",
+  "warehouse_pending_count": "{count} pending",
+  "@warehouse_pending_count": {
+    "placeholders": {
+      "count": {
+        "type": "String"
+      }
+    }
+  },
+  "warehouse_stock_value": "Stock Value",
+  "login_welcome_back": "Welcome back",
+  "login_sign_in_hint": "Sign in to your role account to continue.",
+  "login_sign_in": "Sign In",
+  "login_username_required": "Username is required",
+  "login_password_required": "Password is required",
+  "login_demo_accounts": "Demo accounts",
+  "login_demo_accounts_values": "Admin: admin / admin123\nManager: manager / manager123\nCashier: cashier / cashier123",
+  "login_hero_title": "Supercharge\nYour Sales",
+  "login_hero_subtitle": "A modern, lightning-fast point of sale system designed to help you manage your inventory, process sales securely, and run your business seamlessly.",
+  "settings_title": "Settings",
+  "settings_last_update": "Last update: {value}",
+  "@settings_last_update": {
+    "placeholders": {
+      "value": {
+        "type": "String"
+      }
+    }
+  },
+  "settings_market_name": "Market Name *",
+  "settings_receipt_footer": "Receipt Footer",
+  "settings_language": "Language",
+  "settings_receipt_setup_title": "Receipt Setup",
+  "settings_receipt_setup_subtitle": "Edit receipt header/footer and preview live.",
+  "settings_receipt_saved": "Receipt information saved",
+  "settings_save_receipt_setup": "Save Receipt Setup",
+  "settings_receipt_preview": "Receipt Preview",
+  "settings_market_name_placeholder": "Market Name",
+  "settings_invoice_preview": "Invoice: PREVIEW",
+  "settings_sample_product": "Sample Product",
+  "settings_sample_item_line": "1 x IQD 500",
+  "settings_sample_total_amount": "IQD 500",
+  "settings_receipt_footer_placeholder": "Receipt footer",
+  "users_title": "Users",
+  "users_subtitle": "Manage user accounts, roles and activation status.",
+  "users_search_hint": "Search users",
+  "users_create_user": "Create User",
+  "users_edit_user": "Edit User",
+  "users_no_users": "No users",
+  "users_no_users_message": "Create users for admins, managers, and cashiers.",
+  "users_delete_user": "Delete User",
+  "users_delete_user_message": "Delete \"{username}\" permanently?",
+  "@users_delete_user_message": {
+    "placeholders": {
+      "username": {
+        "type": "String"
+      }
+    }
+  },
+  "users_deleted": "User deleted",
+  "users_password_keep": "Password (leave empty to keep)",
+  "users_password_required": "Password *",
+  "categories_title": "Categories",
+  "categories_subtitle": "Create and maintain product categories.",
+  "categories_search_hint": "Search category",
+  "categories_no_categories": "No categories",
+  "categories_no_categories_message": "Add your first category.",
+  "categories_description": "Description",
+  "categories_create": "Create Category",
+  "categories_edit": "Edit Category",
+  "categories_delete_title": "Delete Category",
+  "categories_delete_message": "Delete \"{name}\" permanently?",
+  "@categories_delete_message": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "categories_deleted": "Category deleted",
+  "suppliers_title": "Suppliers",
+  "suppliers_subtitle": "Manage supplier contact details and status.",
+  "suppliers_search_hint": "Search supplier",
+  "suppliers_no_suppliers": "No suppliers",
+  "suppliers_no_suppliers_message": "Add at least one supplier for purchases.",
+  "suppliers_create": "Create Supplier",
+  "suppliers_edit": "Edit Supplier",
+  "suppliers_delete_title": "Delete Supplier",
+  "suppliers_delete_message": "Delete \"{name}\" permanently?",
+  "@suppliers_delete_message": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "suppliers_deleted": "Supplier deleted",
+  "products_today_sales": "Today Sales",
+  "products_warehouse_linked": "Warehouse linked",
+  "products_invoices_today": "Invoices Today",
+  "products_from_pos": "From POS",
+  "products_average_basket": "Average Basket",
+  "products_sales_invoices": "Sales / Invoices",
+  "products_vegetables": "Vegetables",
+  "products_vegetables_required_subtitle": "Vegetables category is required before adding items.",
+  "products_create_vegetables_first": "Create Vegetables category first",
+  "products_create_vegetables_message": "Create it here directly, then start adding vegetables items.",
+  "products_create_vegetables": "Create Vegetables Category",
+  "products_vegetables_created": "Vegetables category created",
+  "products_vegetables_inventory": "Vegetables Inventory",
+  "products_vegetables_inventory_subtitle": "Manage vegetables items and stock.",
+  "products_title": "Products",
+  "products_subtitle": "Manage product catalog, pricing, stock and expiry.",
+  "products_search_hint": "Search name or barcode",
+  "products_status_filter": "Status",
+  "products_no_products": "No products",
+  "products_no_products_message": "Try changing filters or create a product.",
+  "products_no_vegetables": "No vegetables",
+  "products_no_vegetables_message": "Create your first vegetable item.",
+  "products_barcode": "Barcode",
+  "products_buy": "Buy",
+  "products_sell": "Sell",
+  "products_min": "Min",
+  "products_delete_title": "Delete Product",
+  "products_delete_message": "This will remove \"{name}\" from product list. Continue?",
+  "@products_delete_message": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "products_deleted": "Product deleted",
+  "products_saved": "Product saved",
+  "products_create": "Create Product",
+  "products_edit": "Edit Product",
+  "products_purchase_price": "Purchase Price *",
+  "products_sale_price": "Sale Price *",
+  "products_sale_price_kg": "Sale Price (per kg) *",
+  "products_product_image": "Product Image (optional)",
+  "products_browse": "Browse",
+  "products_min_qty": "Min Qty *",
+  "products_min_qty_kg": "Min Qty (kg) *",
+  "products_current_qty": "Current Qty",
+  "products_current_qty_manual": "Current Qty (manual) *",
+  "products_current_qty_kg": "Current Qty (kg)",
+  "products_current_qty_kg_manual": "Current Qty (kg, manual) *",
+  "products_expiry_date": "Expiry Date",
+  "products_manual_adjust": "Manual stock adjustment",
+  "products_manual_adjust_subtitle": "Enable only for controlled inventory correction.",
+  "products_invalid_number": "Invalid number",
+  "products_must_be_positive": "Must be zero or positive",
+  "products_create_vegetables_first_short": "Create category \"Vegetables\" first.",
+  "purchases_title": "Purchases",
+  "purchases_subtitle": "Create purchase invoices and manage posting status.",
+  "purchases_search_hint": "Search invoice",
+  "purchases_no_purchases": "No purchases",
+  "purchases_no_purchases_message": "Create a purchase invoice to increase stock.",
+  "purchases_create": "Create Purchase",
+  "purchases_invoice_no": "Invoice No *",
+  "purchases_items": "Items",
+  "purchases_add_item": "Add Item",
+  "purchases_add_line_item": "Add at least one line item.",
+  "purchases_unit_cost": "Unit Cost",
+  "purchases_stock_impact": "Stock impact: POSTED adds stock, CANCELED does not add stock.",
+  "purchases_view": "View",
+  "purchases_cancel_purchase": "Cancel Purchase",
+  "purchases_cancel_purchase_message": "Type CONFIRM to cancel and reverse stock impact.",
+  "purchases_cancel_failed": "Cannot cancel: some product quantities are already consumed.",
+  "sales_title": "Sales History",
+  "sales_subtitle": "Review invoices and void when needed.",
+  "sales_search_hint": "Search invoice or cashier",
+  "sales_no_sales": "No sales found",
+  "sales_no_sales_message": "Complete at least one sale from POS.",
+  "sales_cashier": "Cashier",
+  "sales_amounts": "Amounts",
+  "sales_actions": "Actions",
+  "sales_amount_summary": "G {gross}  |  R {returned}  |  N {net}",
+  "@sales_amount_summary": {
+    "placeholders": {
+      "gross": {
+        "type": "String"
+      },
+      "returned": {
+        "type": "String"
+      },
+      "net": {
+        "type": "String"
+      }
+    }
+  },
+  "sales_void_sale": "Void Sale",
+  "sales_void_sale_message": "Type CONFIRM to void this invoice.",
+  "sales_void_reason": "Void reason",
+  "sales_required_audit": "Required for audit",
+  "sales_return_items": "Return Items - {invoice}",
+  "@sales_return_items": {
+    "placeholders": {
+      "invoice": {
+        "type": "String"
+      }
+    }
+  },
+  "sales_sold_qty": "Sold {value}",
+  "@sales_sold_qty": {
+    "placeholders": {
+      "value": {
+        "type": "String"
+      }
+    }
+  },
+  "sales_remain_qty": "Remain {value}",
+  "@sales_remain_qty": {
+    "placeholders": {
+      "value": {
+        "type": "String"
+      }
+    }
+  },
+  "sales_return": "Return",
+  "sales_invalid": "Invalid",
+  "sales_max": "Max {value}",
+  "@sales_max": {
+    "placeholders": {
+      "value": {
+        "type": "String"
+      }
+    }
+  },
+  "sales_reason_required": "Reason *",
+  "sales_return_success": "Return processed successfully",
+  "sales_process_return": "Process Return",
+  "alerts_title": "Inventory Alerts",
+  "alerts_subtitle": "Track low stock and expiry warnings.",
+  "alerts_search_hint": "Search alerts",
+  "alerts_no_alerts": "No alerts",
+  "alerts_no_alerts_message": "Everything is currently under control.",
+  "alerts_unknown_product": "Unknown product",
+  "pos_cart_items_count": "Cart Items Count",
+  "pos_current_cart_qty": "Current cart quantity",
+  "pos_cart_total": "Cart Total (IQD)",
+  "pos_live_cart_amount": "Live cart amount",
+  "pos_selected_payment": "Selected Payment Method",
+  "pos_checkout_mode": "Checkout mode",
+  "pos_title": "POS",
+  "pos_subtitle_default": "Scan and checkout quickly with colorful product tiles.",
+  "pos_subtitle_vegetables": "Vegetables mode: showing only vegetables items.",
+  "pos_search_hint": "Scan barcode or search name",
+  "pos_create_vegetables_first": "Create category \"Vegetables\" first to use Vegetables mode.",
+  "pos_all_items": "All Items",
+  "pos_vegetables": "Vegetables",
+  "pos_current_cart": "Current Cart",
+  "pos_current_cart_subtitle": "Manage quantity and checkout.",
+  "pos_quick_add_qty": "Quick add quantity",
+  "pos_quick_add_hint": "Type kg quantity (example: 1 or 1.5)",
+  "pos_add": "Add",
+  "pos_adds_kg_last": "Adds kg to last added item",
+  "pos_adds_last": "Adds to last added item",
+  "pos_no_items": "No items yet",
+  "pos_no_items_message": "Add products from left panel to begin checkout.",
+  "pos_remove_item": "Remove item",
+  "pos_notes_hint": "Optional",
+  "pos_preview_invoice": "Preview Invoice",
+  "pos_confirm_sale": "Confirm Sale",
+  "pos_cannot_add_stock": "Cannot add more than stock for {name} (available to add: {value}).",
+  "@pos_cannot_add_stock": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      },
+      "value": {
+        "type": "String"
+      }
+    }
+  },
+  "pos_valid_qty": "Enter a valid quantity (for example: 1 or 1.5).",
+  "pos_no_last_item": "No last item yet. Scan or add one product first.",
+  "pos_last_item_not_found": "Last item not found. Add a product again.",
+  "pos_invoice_label": "Invoice: {value}",
+  "@pos_invoice_label": {
+    "placeholders": {
+      "value": {
+        "type": "String"
+      }
+    }
+  },
+  "pos_date_label": "Date: {value}",
+  "@pos_date_label": {
+    "placeholders": {
+      "value": {
+        "type": "String"
+      }
+    }
+  },
+  "receipts_daily": "Daily receipts",
+  "receipts_monthly": "Monthly receipts",
+  "receipts_daily_net": "Daily Net",
+  "receipts_daily_returns": "Daily Returns",
+  "receipts_daily_avg": "Daily Avg Basket",
+  "receipts_monthly_net": "Monthly Net",
+  "receipts_monthly_returns": "Monthly Returns",
+  "receipts_monthly_avg": "Monthly Avg Basket",
+  "receipts_invoices_count": "{count} invoices",
+  "@receipts_invoices_count": {
+    "placeholders": {
+      "count": {
+        "type": "String"
+      }
+    }
+  },
+  "receipts_gross": "Gross {value}",
+  "@receipts_gross": {
+    "placeholders": {
+      "value": {
+        "type": "String"
+      }
+    }
+  },
+  "receipts_net_per_invoice": "Net / invoices",
+  "receipts_daily_list": "Daily Invoice List",
+  "receipts_daily_list_subtitle": "Readable list with cashier and return effect.",
+  "receipts_no_daily": "No daily receipts",
+  "receipts_no_daily_message": "No invoices for selected day.",
+  "receipts_net": "Net {value}",
+  "@receipts_net": {
+    "placeholders": {
+      "value": {
+        "type": "String"
+      }
+    }
+  },
+  "receipts_gross_returned": "Gross {gross}  •  Returned {returned}",
+  "@receipts_gross_returned": {
+    "placeholders": {
+      "gross": {
+        "type": "String"
+      },
+      "returned": {
+        "type": "String"
+      }
+    }
+  },
+  "receipts_monthly_summary": "Monthly Summary by Day",
+  "receipts_monthly_summary_subtitle": "Each day with invoice count, gross, returned, and net.",
+  "receipts_days_count": "{count} days",
+  "@receipts_days_count": {
+    "placeholders": {
+      "count": {
+        "type": "String"
+      }
+    }
+  },
+  "receipts_no_monthly": "No monthly receipts",
+  "receipts_no_monthly_message": "No invoices for selected month.",
+  "product_low_stock_badge": "LOW STOCK",
+  "product_in_stock": "In Stock: {value}",
+  "@product_in_stock": {
+    "placeholders": {
+      "value": {
+        "type": "String"
+      }
+    }
+  },
+  "product_per_kg": "{value} /kg",
+  "@product_per_kg": {
+    "placeholders": {
+      "value": {
+        "type": "String"
+      }
+    }
+  },
+  "unit_kg": "kg",
+  "errors_init_db": "Failed to initialize local database.",
+  "errors_invalid_credentials": "Invalid credentials or inactive account.",
+  "errors_unique_barcode": "Barcode already exists.",
+  "errors_unique_username": "Username already exists.",
+  "errors_db_generic": "Database error: {error}",
+  "@errors_db_generic": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "errors_delete_referenced_product": "Cannot delete: Product is referenced in database records.",
+  "errors_delete_category_linked": "Cannot delete category: products are linked to it.",
+  "errors_delete_supplier_linked": "Cannot delete supplier: purchase records are linked to it.",
+  "errors_delete_last_admin": "Cannot delete the last admin user.",
+  "errors_only_paid_return": "Only paid invoices can process returns.",
+  "errors_return_items_required": "Add at least one item quantity to return.",
+  "errors_return_qty_positive": "Return quantity must be greater than zero.",
+  "errors_return_qty_exceeds": "Return quantity exceeds sold quantity for {name}.",
+  "@errors_return_qty_exceeds": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "alerts_low_stock_message": "{name} is below minimum quantity.",
+  "@alerts_low_stock_message": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "receipt_print_offline": "Printer offline or not connected.",
+  "receipt_print_sent": "Receipt sent to printer: {name}",
+  "@receipt_print_sent": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "receipt_invoice": "Invoice: {value}",
+  "@receipt_invoice": {
+    "placeholders": {
+      "value": {
+        "type": "String"
+      }
+    }
+  },
+  "receipt_date": "Date: {value}",
+  "@receipt_date": {
+    "placeholders": {
+      "value": {
+        "type": "String"
+      }
+    }
+  },
+  "receipt_payment": "Payment: {value}",
+  "@receipt_payment": {
+    "placeholders": {
+      "value": {
+        "type": "String"
+      }
+    }
+  },
+  "receipt_total": "TOTAL",
+  "receipt_notes": "Notes: {value}",
+  "@receipt_notes": {
+    "placeholders": {
+      "value": {
+        "type": "String"
+      }
+    }
+  }
+}

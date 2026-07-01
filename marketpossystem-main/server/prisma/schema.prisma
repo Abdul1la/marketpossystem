@@ -1,0 +1,220 @@
+// Local dev: SQLite. For Spaceship production switch provider to "mysql"
+// (and money columns to Decimal). The model shapes stay identical.
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "sqlite"
+  url      = env("DATABASE_URL")
+}
+
+// ---------------------------------------------------------------------------
+// Tenancy & sync infrastructure
+// ---------------------------------------------------------------------------
+model Owner {
+  id       Int      @id @default(autoincrement())
+  email    String   @unique
+  password String // demo: plaintext check; production: bcrypt
+  fullName String?
+  markets  Market[]
+}
+
+model Market {
+  id        Int      @id @default(autoincrement())
+  ownerId   Int
+  name      String
+  createdAt DateTime @default(now())
+  owner     Owner    @relation(fields: [ownerId], references: [id])
+}
+
+model Device {
+  id         String   @id
+  marketId   Int
+  name       String?
+  tokenHash  String
+  pairedAt   DateTime @default(now())
+  lastSeenAt DateTime?
+}
+
+model PairingCode {
+  code      String    @id
+  marketId  Int
+  expiresAt DateTime
+  usedAt    DateTime?
+}
+
+model SyncEvent {
+  marketId  Int
+  deviceId  String
+  seq       Int
+  appliedAt DateTime @default(now())
+
+  @@id([marketId, deviceId, seq])
+}
+
+// ---------------------------------------------------------------------------
+// Mirrored business tables (keyed by marketId + clientId)
+// ---------------------------------------------------------------------------
+model Category {
+  id          Int     @id @default(autoincrement())
+  marketId    Int
+  clientId    Int
+  name        String
+  description String?
+  isActive    Boolean @default(true)
+
+  @@unique([marketId, clientId])
+}
+
+model Product {
+  id               Int       @id @default(autoincrement())
+  marketId         Int
+  clientId         Int
+  name             String
+  barcode          String?
+  purchasePrice    Float     @default(0)
+  salePrice        Float     @default(0)
+  currentQty       Float     @default(0)
+  categoryClientId Int?
+  expiryDate       DateTime?
+  minQty           Float     @default(0)
+  isActive         Boolean   @default(true)
+  isDeleted        Boolean   @default(false)
+
+  @@unique([marketId, clientId])
+}
+
+model SyncUser {
+  id       Int     @id @default(autoincrement())
+  marketId Int
+  clientId Int
+  fullName String
+  username String
+  role     String
+  isActive Boolean @default(true)
+
+  @@unique([marketId, clientId])
+}
+
+model Supplier {
+  id       Int     @id @default(autoincrement())
+  marketId Int
+  clientId Int
+  name     String
+  phone    String?
+  address  String?
+  notes    String?
+  isActive Boolean @default(true)
+
+  @@unique([marketId, clientId])
+}
+
+model Setting {
+  id            Int      @id @default(autoincrement())
+  marketId      Int      @unique
+  marketName    String
+  address       String?
+  phone         String?
+  receiptFooter String?
+  updatedAt     DateTime @default(now())
+}
+
+model Sale {
+  id              Int        @id @default(autoincrement())
+  marketId        Int
+  clientId        Int
+  invoiceNo       String
+  saleDatetime    DateTime
+  totalFinal      Float      @default(0)
+  paymentMethod   String
+  createdByUserId Int
+  status          String     @default("PAID")
+  notes           String?
+  voidReason      String?
+  items           SaleItem[]
+
+  @@unique([marketId, clientId])
+}
+
+model SaleItem {
+  id              Int   @id @default(autoincrement())
+  marketId        Int
+  saleClientId    Int
+  productClientId Int
+  qty             Float
+  unitPrice       Float
+  lineTotal       Float
+  sale            Sale  @relation(fields: [marketId, saleClientId], references: [marketId, clientId], onDelete: Cascade)
+
+  @@index([marketId, saleClientId])
+}
+
+model SaleReturn {
+  id                Int              @id @default(autoincrement())
+  marketId          Int
+  clientId          Int
+  saleClientId      Int
+  returnDatetime    DateTime
+  reason            String?
+  processedByUserId Int
+  items             SaleReturnItem[]
+
+  @@unique([marketId, clientId])
+}
+
+model SaleReturnItem {
+  id                 Int        @id @default(autoincrement())
+  marketId           Int
+  saleReturnClientId Int
+  productClientId    Int
+  qty                Float
+  unitPrice          Float
+  lineTotal          Float
+  saleReturn         SaleReturn @relation(fields: [marketId, saleReturnClientId], references: [marketId, clientId], onDelete: Cascade)
+
+  @@index([marketId, saleReturnClientId])
+}
+
+model Purchase {
+  id               Int            @id @default(autoincrement())
+  marketId         Int
+  clientId         Int
+  supplierClientId Int?
+  invoiceNo        String?
+  purchaseDatetime DateTime
+  totalAmount      Float          @default(0)
+  notes            String?
+  createdByUserId  Int?
+  status           String         @default("POSTED")
+  items            PurchaseItem[]
+
+  @@unique([marketId, clientId])
+}
+
+model PurchaseItem {
+  id               Int      @id @default(autoincrement())
+  marketId         Int
+  purchaseClientId Int
+  productClientId  Int
+  qty              Float
+  unitCost         Float
+  lineTotal        Float
+  purchase         Purchase @relation(fields: [marketId, purchaseClientId], references: [marketId, clientId], onDelete: Cascade)
+
+  @@index([marketId, purchaseClientId])
+}
+
+model Alert {
+  id              Int       @id @default(autoincrement())
+  marketId        Int
+  clientId        Int
+  productClientId Int
+  alertType       String
+  message         String
+  isResolved      Boolean   @default(false)
+  createdAt       DateTime  @default(now())
+  resolvedAt      DateTime?
+
+  @@unique([marketId, clientId])
+}

@@ -1,0 +1,3 @@
+class PurchasesState {
+  String query = '';
+}
